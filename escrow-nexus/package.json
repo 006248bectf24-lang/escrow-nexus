@@ -1,0 +1,15 @@
+{
+  "name": "escrow-nexus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-Vendor Marketplace with Escrow Payments, Split Payouts, Order State Machine, and Background Job Queue",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev": "npx concurrently -n SERVER,CLIENT -c cyan,blue \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "start": "npm run start --prefix server",
+    "test": "npm test --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,970 @@
+{
+  "users": [
+    {
+      "id": "usr_buyer_1",
+      "name": "Zainab Tariq",
+      "email": "buyer@escrownexus.dev",
+      "passwordHash": "$2a$10$mshE..PDaEJIGAyPeN8sTuT/SeR0weAOMGj9aTwXgwEKqyPKfr.ie",
+      "role": "Buyer",
+      "avatar": "https://api.dicebear.com/9.x/initials/svg?seed=ZT&backgroundColor=0284c7",
+      "createdAt": "2026-11-25T15:47:29.994Z"
+    },
+    {
+      "id": "usr_vendor_1",
+      "name": "Hamza Siddiqui",
+      "email": "vendor1@escrownexus.dev",
+      "passwordHash": "$2a$10$mshE..PDaEJIGAyPeN8sTuT/SeR0weAOMGj9aTwXgwEKqyPKfr.ie",
+      "role": "Vendor",
+      "avatar": "https://api.dicebear.com/9.x/initials/svg?seed=HS&backgroundColor=0ea5e9",
+      "kyc": {
+        "status": "APPROVED",
+        "businessName": "CyberCore Hardware Labs",
+        "taxId": "PK-NTN-8841209",
+        "bankAccount": "IBAN-PK36SCBL0000001123456702",
+        "stripeAccountId": "acct_sandbox_cybercore_01",
+        "submittedAt": "2026-11-25T15:47:29.994Z"
+      },
+      "createdAt": "2026-11-25T15:47:29.994Z"
+    },
+    {
+      "id": "usr_vendor_2",
+      "name": "Ayesha Malik",
+      "email": "vendor2@escrownexus.dev",
+      "passwordHash": "$2a$10$mshE..PDaEJIGAyPeN8sTuT/SeR0weAOMGj9aTwXgwEKqyPKfr.ie",
+      "role": "Vendor",
+      "avatar": "https://api.dicebear.com/9.x/initials/svg?seed=AM&backgroundColor=0369a1",
+      "kyc": {
+        "status": "APPROVED",
+        "businessName": "NovaTech Peripherals",
+        "taxId": "PK-NTN-7739104",
+        "bankAccount": "IBAN-PK91MEZN0002310104591201",
+        "stripeAccountId": "acct_sandbox_novatech_02",
+        "submittedAt": "2026-11-25T15:47:29.994Z"
+      },
+      "createdAt": "2026-11-25T15:47:29.994Z"
+    },
+    {
+      "id": "usr_vendor_3",
+      "name": "Bilal Ahmed",
+      "email": "vendor3@escrownexus.dev",
+      "passwordHash": "$2a$10$mshE..PDaEJIGAyPeN8sTuT/SeR0weAOMGj9aTwXgwEKqyPKfr.ie",
+      "role": "Vendor",
+      "avatar": "https://api.dicebear.com/9.x/initials/svg?seed=BA&backgroundColor=1e3a8a",
+      "kyc": {
+        "status": "PENDING",
+        "businessName": "Quantum Embedded Studio",
+        "taxId": "PK-NTN-5520198",
+        "bankAccount": "IBAN-PK44HABB0000991283746501",
+        "stripeAccountId": "acct_sandbox_quantum_03",
+        "submittedAt": "2026-11-26T15:47:29.994Z"
+      },
+      "createdAt": "2026-11-26T15:47:29.994Z"
+    },
+    {
+      "id": "usr_admin_1",
+      "name": "Nisar Ali",
+      "email": "admin@escrownexus.dev",
+      "passwordHash": "$2a$10$mshE..PDaEJIGAyPeN8sTuT/SeR0weAOMGj9aTwXgwEKqyPKfr.ie",
+      "role": "Admin",
+      "avatar": "https://api.dicebear.com/9.x/initials/svg?seed=NA&backgroundColor=0f172a",
+      "createdAt": "2026-11-25T15:47:29.994Z"
+    },
+    {
+      "id": "usr_4a3efade",
+      "name": "Azeesha Naveed",
+      "email": "azeesga12@gmail.com",
+      "passwordHash": "$2a$10$eZ39jSIr8aQKL0HXqy4b.uN0l7Y5PtWxM4uu7ir092S1KFAB702Ge",
+      "role": "Vendor",
+      "avatar": "https://api.dicebear.com/9.x/initials/svg?seed=Azeesha%20Naveed&backgroundColor=0ea5e9",
+      "kyc": {
+        "status": "UNSUBMITTED",
+        "businessName": "",
+        "taxId": "",
+        "bankAccount": "",
+        "stripeAccountId": ""
+      },
+      "createdAt": "2026-11-27T16:03:08.751Z"
+    },
+    {
+      "id": "usr_deb9700a",
+      "name": "Azeesha",
+      "email": "azeeha12@gmail.com",
+      "passwordHash": "$2a$10$6j9xgvLiQXbHA1h6eJ4geegDqCXTUZafbwgIKSOno2j2RbIl8wFgC",
+      "role": "Buyer",
+      "avatar": "https://api.dicebear.com/9.x/initials/svg?seed=Azeesha&backgroundColor=0ea5e9",
+      "createdAt": "2026-11-27T16:03:47.893Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_1",
+      "vendorId": "usr_vendor_1",
+      "name": "Aegis X1 Developer Workstation",
+      "description": "14-core mobile workstation engineered for full-stack builds, Docker clusters, and local LLM inference with dual NVMe slots and aluminum chassis.",
+      "category": "Workstations",
+      "priceMinor": 149900,
+      "stock": 0,
+      "rating": 4.9,
+      "reviewCount": 42,
+      "popularity": 112,
+      "images": [
+        "/api/placeholder/workstation"
+      ],
+      "visualTheme": {
+        "icon": "Laptop",
+        "accent": "#0ea5e9",
+        "badge": "Flagship"
+      },
+      "variants": {
+        "colors": [
+          "Obsidian Slate",
+          "Cyber Silver"
+        ],
+        "sizes": [
+          "16GB / 1TB",
+          "32GB / 2TB"
+        ]
+      },
+      "status": "ACTIVE",
+      "flagged": false,
+      "createdAt": "2026-11-25T15:47:29.994Z"
+    },
+    {
+      "id": "prod_2",
+      "vendorId": "usr_vendor_1",
+      "name": "NetPulse 10G Managed PoE+ Switch",
+      "description": "8-port multi-gigabit Layer-3 managed switch with SFP+ fiber uplinks, VLAN isolation, and real-time packet telemetry.",
+      "category": "Networking",
+      "priceMinor": 32900,
+      "stock": 15,
+      "rating": 4.8,
+      "reviewCount": 29,
+      "popularity": 94,
+      "images": [
+        "/api/placeholder/networking"
+      ],
+      "visualTheme": {
+        "icon": "Network",
+        "accent": "#38bdf8",
+        "badge": "Enterprise"
+      },
+      "variants": {
+        "colors": [
+          "Matte Black"
+        ],
+        "sizes": [
+          "8-Port",
+          "16-Port"
+        ]
+      },
+      "status": "ACTIVE",
+      "flagged": false,
+      "createdAt": "2026-11-25T15:47:29.994Z"
+    },
+    {
+      "id": "prod_3",
+      "vendorId": "usr_vendor_1",
+      "name": "Sentinel Hardware Security Key Pro",
+      "description": "FIDO2 / WebAuthn USB-C + NFC cryptographic token with tamper-proof secure element for zero-trust SSH and Git signing.",
+      "category": "Cybersecurity",
+      "priceMinor": 6900,
+      "stock": 58,
+      "rating": 4.9,
+      "reviewCount": 114,
+      "popularity": 95,
+      "images": [
+        "/api/placeholder/security"
+      ],
+      "visualTheme": {
+        "icon": "ShieldCheck",
+        "accent": "#22d3ee",
+        "badge": "Top Rated"
+      },
+      "variants": {
+        "colors": [
+          "Titanium Blue",
+          "Stealth Black"
+        ],
+        "sizes": [
+          "USB-C + NFC",
+          "USB-A + NFC"
+        ]
+      },
+      "status": "ACTIVE",
+      "flagged": false,
+      "createdAt": "2026-11-25T15:47:29.994Z"
+    },
+    {
+      "id": "prod_4",
+      "vendorId": "usr_vendor_2",
+      "name": "Vortex 75% Gasket Mechanical Keyboard",
+      "description": "Hot-swappable CNC aluminum mechanical keyboard with QMK/VIA firmware, south-facing RGB, and lubricated linear switches.",
+      "category": "Peripherals",
+      "priceMinor": 16500,
+      "stock": 31,
+      "rating": 4.7,
+      "reviewCount": 64,
+      "popularity": 91,
+      "images": [
+        "/api/placeholder/keyboard"
+      ],
+      "visualTheme": {
+        "icon": "Keyboard",
+        "accent": "#0ea5e9",
+        "badge": "Bestseller"
+      },
+      "variants": {
+        "colors": [
+          "Midnight Cyan",
+          "Carbon Gray"
+        ],
+        "sizes": [
+          "Tactile Brown",
+          "Linear Red"
+        ]
+      },
+      "status": "ACTIVE",
+      "flagged": false,
+      "createdAt": "2026-11-26T15:47:29.994Z"
+    },
+    {
+      "id": "prod_5",
+      "vendorId": "usr_vendor_2",
+      "name": "SiliconForge RISC-V Dev Kit",
+      "description": "Dual-core RISC-V + FPGA prototyping board with PCIe Gen3, Gigabit Ethernet, GPIO headers, and onboard JTAG debugger.",
+      "category": "Embedded Systems",
+      "priceMinor": 11900,
+      "stock": 18,
+      "rating": 4.8,
+      "reviewCount": 37,
+      "popularity": 85,
+      "images": [
+        "/api/placeholder/embedded"
+      ],
+      "visualTheme": {
+        "icon": "Cpu",
+        "accent": "#38bdf8",
+        "badge": "Lab Ready"
+      },
+      "variants": {
+        "colors": [
+          "Ocean PCB"
+        ],
+        "sizes": [
+          "Standard Kit",
+          "Pro Kit + Enclosure"
+        ]
+      },
+      "status": "ACTIVE",
+      "flagged": false,
+      "createdAt": "2026-11-26T15:47:29.994Z"
+    },
+    {
+      "id": "prod_6",
+      "vendorId": "usr_vendor_2",
+      "name": "Spectra 34\" Curved Ultrawide Monitor",
+      "description": "WQHD 144Hz IPS panel with 99% DCI-P3 color accuracy, 90W USB-C power delivery, and built-in KVM switch for dual setups.",
+      "category": "Workstations",
+      "priceMinor": 54900,
+      "stock": 9,
+      "rating": 4.9,
+      "reviewCount": 51,
+      "popularity": 93,
+      "images": [
+        "/api/placeholder/monitor"
+      ],
+      "visualTheme": {
+        "icon": "Monitor",
+        "accent": "#0284c7",
+        "badge": "Limited Stock"
+      },
+      "variants": {
+        "colors": [
+          "Matte Black"
+        ],
+        "sizes": [
+          "34-inch WQHD"
+        ]
+      },
+      "status": "ACTIVE",
+      "flagged": false,
+      "createdAt": "2026-11-26T15:47:29.994Z"
+    },
+    {
+      "id": "prod_7",
+      "vendorId": "usr_vendor_1",
+      "name": "PacketHawk Wi-Fi 7 Tri-Band Analyzer",
+      "description": "Portable spectrum analyzer and packet capture adapter supporting 6GHz monitor mode and automated rogue-AP detection.",
+      "category": "Cybersecurity",
+      "priceMinor": 21500,
+      "stock": 12,
+      "rating": 4.6,
+      "reviewCount": 18,
+      "popularity": 79,
+      "images": [
+        "/api/placeholder/wifihawk"
+      ],
+      "visualTheme": {
+        "icon": "Radar",
+        "accent": "#06b6d4",
+        "badge": "Pro Tool"
+      },
+      "variants": {
+        "colors": [
+          "Anodized Blue"
+        ],
+        "sizes": [
+          "Single Antenna",
+          "Dual High-Gain"
+        ]
+      },
+      "status": "ACTIVE",
+      "flagged": false,
+      "createdAt": "2026-11-27T15:47:29.993Z"
+    },
+    {
+      "id": "prod_8",
+      "vendorId": "usr_vendor_2",
+      "name": "Precision Logic Analyzer 16-Ch",
+      "description": "500MS/s USB-C digital logic analyzer with SPI, I2C, UART, and CAN bus protocol decoders for embedded debugging.",
+      "category": "Embedded Systems",
+      "priceMinor": 13900,
+      "stock": 0,
+      "rating": 4.7,
+      "reviewCount": 23,
+      "popularity": 74,
+      "images": [
+        "/api/placeholder/logic"
+      ],
+      "visualTheme": {
+        "icon": "Activity",
+        "accent": "#38bdf8",
+        "badge": "Restocking"
+      },
+      "variants": {
+        "colors": [
+          "Slate"
+        ],
+        "sizes": [
+          "16-Channel"
+        ]
+      },
+      "status": "ACTIVE",
+      "flagged": false,
+      "createdAt": "2026-11-27T15:47:29.993Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_9244_51c4",
+      "checkoutGroupId": "chk_b77f6f04",
+      "buyerId": "usr_deb9700a",
+      "vendorId": "usr_vendor_1",
+      "paymentIntentId": "pi_sandbox_28661a15-336",
+      "items": [
+        {
+          "productId": "prod_2",
+          "name": "NetPulse 10G Managed PoE+ Switch",
+          "variant": "Matte Black",
+          "quantity": 1,
+          "unitPriceMinor": 32900
+        }
+      ],
+      "subtotalMinor": 32900,
+      "platformFeeMinor": 1645,
+      "vendorNetMinor": 31255,
+      "status": "PAID",
+      "escrowStatus": "HELD",
+      "trackingNumber": null,
+      "shippingAddress": "House 14, Street 7, Sector F-10/3, Islamabad",
+      "disputeReason": null,
+      "stateHistory": [
+        {
+          "from": "NONE",
+          "to": "PENDING",
+          "actor": {
+            "id": "usr_deb9700a",
+            "role": "Buyer",
+            "name": "Azeesha"
+          },
+          "note": "Multi-vendor sub-order created at checkout",
+          "timestamp": "2026-11-27T16:12:55.149Z"
+        },
+        {
+          "from": "PENDING",
+          "to": "PAID",
+          "actor": {
+            "id": "system",
+            "role": "EscrowGateway",
+            "name": "Escrow Sandbox"
+          },
+          "note": "Payment captured and held safely in platform escrow",
+          "timestamp": "2026-11-27T16:12:55.149Z"
+        }
+      ],
+      "createdAt": "2026-11-27T16:12:55.149Z",
+      "updatedAt": "2026-11-27T16:12:55.149Z"
+    },
+    {
+      "id": "ord_2602_53d9",
+      "checkoutGroupId": "chk_c12a890d",
+      "buyerId": "usr_deb9700a",
+      "vendorId": "usr_vendor_1",
+      "paymentIntentId": "pi_sandbox_d03cd3a0-ec8",
+      "items": [
+        {
+          "productId": "prod_1",
+          "name": "Aegis X1 Developer Workstation",
+          "variant": "Obsidian Slate",
+          "quantity": 14,
+          "unitPriceMinor": 149900
+        }
+      ],
+      "subtotalMinor": 2098600,
+      "platformFeeMinor": 104930,
+      "vendorNetMinor": 1993670,
+      "status": "PAID",
+      "escrowStatus": "HELD",
+      "trackingNumber": null,
+      "shippingAddress": "House 14, Street 7, Sector F-10/3, Islamabad",
+      "disputeReason": null,
+      "stateHistory": [
+        {
+          "from": "NONE",
+          "to": "PENDING",
+          "actor": {
+            "id": "usr_deb9700a",
+            "role": "Buyer",
+            "name": "Azeesha"
+          },
+          "note": "Multi-vendor sub-order created at checkout",
+          "timestamp": "2026-11-27T16:10:15.368Z"
+        },
+        {
+          "from": "PENDING",
+          "to": "PAID",
+          "actor": {
+            "id": "system",
+            "role": "EscrowGateway",
+            "name": "Escrow Sandbox"
+          },
+          "note": "Payment captured and held safely in platform escrow",
+          "timestamp": "2026-11-27T16:10:15.368Z"
+        }
+      ],
+      "createdAt": "2026-11-27T16:10:15.368Z",
+      "updatedAt": "2026-11-27T16:10:15.368Z"
+    },
+    {
+      "id": "ord_3566_7fbd",
+      "checkoutGroupId": "chk_2140b446",
+      "buyerId": "usr_deb9700a",
+      "vendorId": "usr_vendor_1",
+      "paymentIntentId": "pi_sandbox_b6863201-11e",
+      "items": [
+        {
+          "productId": "prod_2",
+          "name": "NetPulse 10G Managed PoE+ Switch",
+          "variant": "Matte Black",
+          "quantity": 5,
+          "unitPriceMinor": 32900
+        },
+        {
+          "productId": "prod_2",
+          "name": "NetPulse 10G Managed PoE+ Switch",
+          "variant": "Matte Black / 8-Port",
+          "quantity": 1,
+          "unitPriceMinor": 32900
+        }
+      ],
+      "subtotalMinor": 197400,
+      "platformFeeMinor": 9870,
+      "vendorNetMinor": 187530,
+      "status": "PAID",
+      "escrowStatus": "HELD",
+      "trackingNumber": null,
+      "shippingAddress": "House 14, Street 7, Sector F-10/3, Islamabad",
+      "disputeReason": null,
+      "stateHistory": [
+        {
+          "from": "NONE",
+          "to": "PENDING",
+          "actor": {
+            "id": "usr_deb9700a",
+            "role": "Buyer",
+            "name": "Azeesha"
+          },
+          "note": "Multi-vendor sub-order created at checkout",
+          "timestamp": "2026-11-27T16:04:15.432Z"
+        },
+        {
+          "from": "PENDING",
+          "to": "PAID",
+          "actor": {
+            "id": "system",
+            "role": "EscrowGateway",
+            "name": "Escrow Sandbox"
+          },
+          "note": "Payment captured and held safely in platform escrow",
+          "timestamp": "2026-11-27T16:04:15.433Z"
+        }
+      ],
+      "createdAt": "2026-11-27T16:04:15.432Z",
+      "updatedAt": "2026-11-27T16:04:15.433Z"
+    },
+    {
+      "id": "ord_6005_b1f4",
+      "checkoutGroupId": "chk_2140b446",
+      "buyerId": "usr_deb9700a",
+      "vendorId": "usr_vendor_2",
+      "paymentIntentId": "pi_sandbox_b6863201-11e",
+      "items": [
+        {
+          "productId": "prod_5",
+          "name": "SiliconForge RISC-V Dev Kit",
+          "variant": "Ocean PCB",
+          "quantity": 1,
+          "unitPriceMinor": 11900
+        }
+      ],
+      "subtotalMinor": 11900,
+      "platformFeeMinor": 595,
+      "vendorNetMinor": 11305,
+      "status": "PAID",
+      "escrowStatus": "HELD",
+      "trackingNumber": null,
+      "shippingAddress": "House 14, Street 7, Sector F-10/3, Islamabad",
+      "disputeReason": null,
+      "stateHistory": [
+        {
+          "from": "NONE",
+          "to": "PENDING",
+          "actor": {
+            "id": "usr_deb9700a",
+            "role": "Buyer",
+            "name": "Azeesha"
+          },
+          "note": "Multi-vendor sub-order created at checkout",
+          "timestamp": "2026-11-27T16:04:15.432Z"
+        },
+        {
+          "from": "PENDING",
+          "to": "PAID",
+          "actor": {
+            "id": "system",
+            "role": "EscrowGateway",
+            "name": "Escrow Sandbox"
+          },
+          "note": "Payment captured and held safely in platform escrow",
+          "timestamp": "2026-11-27T16:04:15.433Z"
+        }
+      ],
+      "createdAt": "2026-11-27T16:04:15.432Z",
+      "updatedAt": "2026-11-27T16:04:15.433Z"
+    },
+    {
+      "id": "ord_1001",
+      "checkoutGroupId": "chk_9001",
+      "buyerId": "usr_buyer_1",
+      "vendorId": "usr_vendor_1",
+      "paymentIntentId": "pi_sandbox_9001",
+      "items": [
+        {
+          "productId": "prod_3",
+          "name": "Sentinel Hardware Security Key Pro",
+          "variant": "Titanium Blue / USB-C + NFC",
+          "quantity": 2,
+          "unitPriceMinor": 6900
+        }
+      ],
+      "subtotalMinor": 13800,
+      "platformFeeMinor": 690,
+      "vendorNetMinor": 13110,
+      "status": "SHIPPED",
+      "escrowStatus": "HELD",
+      "trackingNumber": "TCS-PK-9928410",
+      "shippingAddress": "House 14, Street 7, Sector F-10/3, Islamabad",
+      "disputeReason": null,
+      "stateHistory": [
+        {
+          "from": "NONE",
+          "to": "PENDING",
+          "actor": {
+            "id": "usr_buyer_1",
+            "role": "Buyer",
+            "name": "Zainab Tariq"
+          },
+          "note": "Order created at checkout",
+          "timestamp": "2026-11-25T15:47:29.994Z"
+        },
+        {
+          "from": "PENDING",
+          "to": "PAID",
+          "actor": {
+            "id": "system",
+            "role": "Webhook",
+            "name": "Stripe Webhook"
+          },
+          "note": "Payment captured into platform escrow",
+          "timestamp": "2026-11-25T15:47:29.994Z"
+        },
+        {
+          "from": "PAID",
+          "to": "SHIPPED",
+          "actor": {
+            "id": "usr_vendor_1",
+            "role": "Vendor",
+            "name": "Hamza Siddiqui"
+          },
+          "note": "Dispatched via TCS Express (TCS-PK-9928410)",
+          "timestamp": "2026-11-26T15:47:29.994Z"
+        }
+      ],
+      "createdAt": "2026-11-25T15:47:29.994Z",
+      "updatedAt": "2026-11-26T15:47:29.994Z"
+    },
+    {
+      "id": "ord_1002",
+      "checkoutGroupId": "chk_9002",
+      "buyerId": "usr_buyer_1",
+      "vendorId": "usr_vendor_2",
+      "paymentIntentId": "pi_sandbox_9002",
+      "items": [
+        {
+          "productId": "prod_4",
+          "name": "Vortex 75% Gasket Mechanical Keyboard",
+          "variant": "Midnight Cyan / Linear Red",
+          "quantity": 1,
+          "unitPriceMinor": 16500
+        }
+      ],
+      "subtotalMinor": 16500,
+      "platformFeeMinor": 825,
+      "vendorNetMinor": 15675,
+      "status": "DELIVERED",
+      "escrowStatus": "RELEASED",
+      "trackingNumber": "LEOP-PK-441209",
+      "shippingAddress": "House 14, Street 7, Sector F-10/3, Islamabad",
+      "disputeReason": null,
+      "stateHistory": [
+        {
+          "from": "NONE",
+          "to": "PENDING",
+          "actor": {
+            "id": "usr_buyer_1",
+            "role": "Buyer",
+            "name": "Zainab Tariq"
+          },
+          "note": "Order created at checkout",
+          "timestamp": "2026-11-25T15:47:29.994Z"
+        },
+        {
+          "from": "PENDING",
+          "to": "PAID",
+          "actor": {
+            "id": "system",
+            "role": "Webhook",
+            "name": "Stripe Webhook"
+          },
+          "note": "Payment captured into platform escrow",
+          "timestamp": "2026-11-25T15:47:29.994Z"
+        },
+        {
+          "from": "PAID",
+          "to": "SHIPPED",
+          "actor": {
+            "id": "usr_vendor_2",
+            "role": "Vendor",
+            "name": "Ayesha Malik"
+          },
+          "note": "Dispatched via Leopards Courier",
+          "timestamp": "2026-11-26T15:47:29.994Z"
+        },
+        {
+          "from": "SHIPPED",
+          "to": "DELIVERED",
+          "actor": {
+            "id": "usr_buyer_1",
+            "role": "Buyer",
+            "name": "Zainab Tariq"
+          },
+          "note": "Buyer confirmed delivery; escrow released",
+          "timestamp": "2026-11-27T15:47:29.993Z"
+        }
+      ],
+      "createdAt": "2026-11-25T15:47:29.994Z",
+      "updatedAt": "2026-11-27T15:47:29.993Z"
+    },
+    {
+      "id": "ord_1003",
+      "checkoutGroupId": "chk_9003",
+      "buyerId": "usr_buyer_1",
+      "vendorId": "usr_vendor_1",
+      "paymentIntentId": "pi_sandbox_9003",
+      "items": [
+        {
+          "productId": "prod_2",
+          "name": "NetPulse 10G Managed PoE+ Switch",
+          "variant": "Matte Black / 8-Port",
+          "quantity": 1,
+          "unitPriceMinor": 32900
+        }
+      ],
+      "subtotalMinor": 32900,
+      "platformFeeMinor": 1645,
+      "vendorNetMinor": 31255,
+      "status": "DISPUTED",
+      "escrowStatus": "FROZEN",
+      "trackingNumber": "TCS-PK-8812031",
+      "shippingAddress": "House 14, Street 7, Sector F-10/3, Islamabad",
+      "disputeReason": "Package arrived with dented SFP+ cage; requesting partial or full refund.",
+      "stateHistory": [
+        {
+          "from": "NONE",
+          "to": "PENDING",
+          "actor": {
+            "id": "usr_buyer_1",
+            "role": "Buyer",
+            "name": "Zainab Tariq"
+          },
+          "note": "Order created",
+          "timestamp": "2026-11-25T15:47:29.994Z"
+        },
+        {
+          "from": "PENDING",
+          "to": "PAID",
+          "actor": {
+            "id": "system",
+            "role": "Webhook",
+            "name": "Stripe Webhook"
+          },
+          "note": "Payment held in escrow",
+          "timestamp": "2026-11-25T15:47:29.994Z"
+        },
+        {
+          "from": "PAID",
+          "to": "SHIPPED",
+          "actor": {
+            "id": "usr_vendor_1",
+            "role": "Vendor",
+            "name": "Hamza Siddiqui"
+          },
+          "note": "Shipped",
+          "timestamp": "2026-11-26T15:47:29.994Z"
+        },
+        {
+          "from": "SHIPPED",
+          "to": "DISPUTED",
+          "actor": {
+            "id": "usr_buyer_1",
+            "role": "Buyer",
+            "name": "Zainab Tariq"
+          },
+          "note": "Buyer opened refund dispute",
+          "timestamp": "2026-11-27T15:47:29.993Z"
+        }
+      ],
+      "createdAt": "2026-11-25T15:47:29.994Z",
+      "updatedAt": "2026-11-27T15:47:29.993Z"
+    }
+  ],
+  "payouts": [
+    {
+      "id": "pay_5001",
+      "orderId": "ord_1002",
+      "vendorId": "usr_vendor_2",
+      "amountMinor": 15675,
+      "platformFeeMinor": 825,
+      "status": "APPROVED",
+      "destinationAccount": "acct_sandbox_novatech_02",
+      "createdAt": "2026-11-27T15:47:29.993Z",
+      "processedAt": "2026-11-27T15:47:29.993Z"
+    }
+  ],
+  "ledger": [
+    {
+      "id": "ldg_1795795975149_ird",
+      "orderId": "ord_9244_51c4",
+      "type": "ESCROW_HOLD",
+      "amountMinor": 32900,
+      "feeMinor": 1645,
+      "netMinor": 31255,
+      "actorId": "usr_deb9700a",
+      "description": "Escrow hold for Order #ord_9244_51c4",
+      "timestamp": "2026-11-27T16:12:55.149Z"
+    },
+    {
+      "id": "ldg_1795795815368_cq2",
+      "orderId": "ord_2602_53d9",
+      "type": "ESCROW_HOLD",
+      "amountMinor": 2098600,
+      "feeMinor": 104930,
+      "netMinor": 1993670,
+      "actorId": "usr_deb9700a",
+      "description": "Escrow hold for Order #ord_2602_53d9",
+      "timestamp": "2026-11-27T16:10:15.368Z"
+    },
+    {
+      "id": "ldg_1795795455433_lzt",
+      "orderId": "ord_3566_7fbd",
+      "type": "ESCROW_HOLD",
+      "amountMinor": 197400,
+      "feeMinor": 9870,
+      "netMinor": 187530,
+      "actorId": "usr_deb9700a",
+      "description": "Escrow hold for Order #ord_3566_7fbd",
+      "timestamp": "2026-11-27T16:04:15.432Z"
+    },
+    {
+      "id": "ldg_1795795455433_xyn",
+      "orderId": "ord_6005_b1f4",
+      "type": "ESCROW_HOLD",
+      "amountMinor": 11900,
+      "feeMinor": 595,
+      "netMinor": 11305,
+      "actorId": "usr_deb9700a",
+      "description": "Escrow hold for Order #ord_6005_b1f4",
+      "timestamp": "2026-11-27T16:04:15.432Z"
+    },
+    {
+      "id": "ldg_1",
+      "orderId": "ord_1001",
+      "type": "ESCROW_HOLD",
+      "amountMinor": 13800,
+      "feeMinor": 690,
+      "netMinor": 13110,
+      "actorId": "usr_buyer_1",
+      "description": "Escrow hold for Order #ord_1001 (CyberCore Hardware Labs)",
+      "timestamp": "2026-11-25T15:47:29.994Z"
+    },
+    {
+      "id": "ldg_2",
+      "orderId": "ord_1002",
+      "type": "ESCROW_HOLD",
+      "amountMinor": 16500,
+      "feeMinor": 825,
+      "netMinor": 15675,
+      "actorId": "usr_buyer_1",
+      "description": "Escrow hold for Order #ord_1002 (NovaTech Peripherals)",
+      "timestamp": "2026-11-25T15:47:29.994Z"
+    },
+    {
+      "id": "ldg_3",
+      "orderId": "ord_1002",
+      "type": "ESCROW_RELEASE",
+      "amountMinor": 15675,
+      "feeMinor": 825,
+      "netMinor": 15675,
+      "actorId": "usr_buyer_1",
+      "description": "Escrow released to NovaTech Peripherals on delivery confirmation",
+      "timestamp": "2026-11-27T15:47:29.993Z"
+    },
+    {
+      "id": "ldg_4",
+      "orderId": "ord_1003",
+      "type": "ESCROW_FREEZE",
+      "amountMinor": 32900,
+      "feeMinor": 1645,
+      "netMinor": 31255,
+      "actorId": "usr_buyer_1",
+      "description": "Escrow frozen pending admin dispute resolution for Order #ord_1003",
+      "timestamp": "2026-11-27T15:47:29.993Z"
+    }
+  ],
+  "processedWebhookEvents": [
+    "evt_race_001"
+  ],
+  "pendingWebhookIntents": {
+    "pi_early_intent_99": {
+      "eventId": "evt_race_001",
+      "status": "PAID",
+      "receivedAt": "2026-11-27T15:47:29.994Z"
+    }
+  },
+  "jobLogs": [
+    {
+      "id": "job_1795795975152_f6gw",
+      "name": "SEND_EMAIL",
+      "status": "COMPLETED",
+      "summary": "Email queued to azeeha12@gmail.com: \"Order Placed (chk_b77f6f04) — Escrow Protected\"",
+      "timestamp": "2026-11-27T16:12:55.152Z"
+    },
+    {
+      "id": "job_1795795815372_15sn",
+      "name": "SEND_EMAIL",
+      "status": "COMPLETED",
+      "summary": "Email queued to azeeha12@gmail.com: \"Order Placed (chk_c12a890d) — Escrow Protected\"",
+      "timestamp": "2026-11-27T16:10:15.372Z"
+    },
+    {
+      "id": "job_1795795455436_jibo",
+      "name": "SEND_EMAIL",
+      "status": "COMPLETED",
+      "summary": "Email queued to azeeha12@gmail.com: \"Order Placed (chk_2140b446) — Escrow Protected\"",
+      "timestamp": "2026-11-27T16:04:15.436Z"
+    },
+    {
+      "id": "job_1795795427900_4gb6",
+      "name": "SEND_EMAIL",
+      "status": "COMPLETED",
+      "summary": "Email queued to azeeha12@gmail.com: \"Welcome to EscrowNexus Marketplace\"",
+      "timestamp": "2026-11-27T16:03:47.900Z"
+    },
+    {
+      "id": "job_1795795388758_ntph",
+      "name": "SEND_EMAIL",
+      "status": "COMPLETED",
+      "summary": "Email queued to azeesga12@gmail.com: \"Welcome to EscrowNexus Marketplace\"",
+      "timestamp": "2026-11-27T16:03:08.758Z"
+    },
+    {
+      "id": "job_1795794450004_l8j8",
+      "name": "PROCESS_WEBHOOK",
+      "status": "COMPLETED",
+      "summary": "Processed webhook event evt_race_001 (payment_intent.succeeded)",
+      "timestamp": "2026-11-27T15:47:30.004Z"
+    }
+  ],
+  "searchIndex": [
+    {
+      "id": "prod_1",
+      "text": "aegis x1 developer workstation 14-core mobile workstation engineered for full-stack builds, docker clusters, and local llm inference with dual nvme slots and aluminum chassis. workstations",
+      "updatedAt": "2026-11-27T15:47:29.993Z"
+    },
+    {
+      "id": "prod_2",
+      "text": "netpulse 10g managed poe+ switch 8-port multi-gigabit layer-3 managed switch with sfp+ fiber uplinks, vlan isolation, and real-time packet telemetry. networking",
+      "updatedAt": "2026-11-27T15:47:29.993Z"
+    },
+    {
+      "id": "prod_3",
+      "text": "sentinel hardware security key pro fido2 / webauthn usb-c + nfc cryptographic token with tamper-proof secure element for zero-trust ssh and git signing. cybersecurity",
+      "updatedAt": "2026-11-27T15:47:29.993Z"
+    },
+    {
+      "id": "prod_4",
+      "text": "vortex 75% gasket mechanical keyboard hot-swappable cnc aluminum mechanical keyboard with qmk/via firmware, south-facing rgb, and lubricated linear switches. peripherals",
+      "updatedAt": "2026-11-27T15:47:29.993Z"
+    },
+    {
+      "id": "prod_5",
+      "text": "siliconforge risc-v dev kit dual-core risc-v + fpga prototyping board with pcie gen3, gigabit ethernet, gpio headers, and onboard jtag debugger. embedded systems",
+      "updatedAt": "2026-11-27T15:47:29.993Z"
+    },
+    {
+      "id": "prod_6",
+      "text": "spectra 34\" curved ultrawide monitor wqhd 144hz ips panel with 99% dci-p3 color accuracy, 90w usb-c power delivery, and built-in kvm switch for dual setups. workstations",
+      "updatedAt": "2026-11-27T15:47:29.993Z"
+    },
+    {
+      "id": "prod_7",
+      "text": "packethawk wi-fi 7 tri-band analyzer portable spectrum analyzer and packet capture adapter supporting 6ghz monitor mode and automated rogue-ap detection. cybersecurity",
+      "updatedAt": "2026-11-27T15:47:29.993Z"
+    },
+    {
+      "id": "prod_8",
+      "text": "precision logic analyzer 16-ch 500ms/s usb-c digital logic analyzer with spi, i2c, uart, and can bus protocol decoders for embedded debugging. embedded systems",
+      "updatedAt": "2026-11-27T15:47:29.993Z"
+    }
+  ]
+}
