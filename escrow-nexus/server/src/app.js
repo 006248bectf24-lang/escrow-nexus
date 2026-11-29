@@ -17,7 +17,7 @@ function createApp() {
   const app = express();
   app.use(
     cors({
-      origin: process.env.CLIENT_URL || 'http://localhost:5173',
+      origin: true,
       credentials: true,
     })
   );
@@ -32,6 +32,10 @@ function createApp() {
       },
     })
   );
+
+  app.get('/', (_req, res) => {
+    res.json({ status: 'ok', service: 'EscrowNexus API', health: '/api/health' });
+  });
 
   app.get('/api/health', (_req, res) => {
     res.json({
